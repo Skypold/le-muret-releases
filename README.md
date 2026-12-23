@@ -1,3 +1,5 @@
+<img src="logo.svg" width="96" alt="Logo Le Muret">
+
 # Le Muret
 
 > **Avant, ça s'appelait Pit Wall.** L'application a changé de nom avec la version 1.3.0, tes sessions sont reprises automatiquement. [L'histoire du projet](HISTOIRE.md)
