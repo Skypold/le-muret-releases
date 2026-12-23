@@ -53,6 +53,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.3.2 | 23/12/2026 | Overlay : message clair quand il manque un tour de référence |
 | 1.3.1 | 23/12/2026 | Nouveau logo |
 | 1.3.0 | 23/12/2026 | Pit Wall devient Le Muret |
 | 1.2.0 | 22/12/2026 | Overlay en jeu |
