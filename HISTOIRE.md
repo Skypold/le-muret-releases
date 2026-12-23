@@ -15,6 +15,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 21 décembre 2026 | Pit Wall 1.1.0 | F1 Manager 2024 : l'application passe aussi du côté des stratèges |
 | 22 décembre 2026 | Pit Wall 1.2.0 | Overlay en jeu |
 | 23 décembre 2026 | **Le Muret 1.3.0** | Nouveau nom |
+| 23 décembre 2026 | Le Muret 1.3.1 | Nouveau logo : le M posé sur le muret |
 
 ## Pourquoi « Le Muret »
 
