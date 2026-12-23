@@ -1,0 +1,26 @@
+# Avant, ça s'appelait Pit Wall
+
+**Le Muret** est né sous le nom de **Pit Wall**. L'application a changé de nom le 23 décembre 2026, avec la version 1.3.0. C'est le même projet, le même code et les mêmes données.
+
+## Au départ, un outil pour deux
+
+Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport automobile, a créé Pit Wall pour un collègue et lui. L'idée : enregistrer leurs tours, comprendre où ils perdaient du temps et se comparer.
+
+## Les étapes
+
+| Date | Version | Étape |
+|---|---|---|
+| 13 décembre 2026 | Pit Wall 1.0.0 | Première version publiée |
+| 13 décembre 2026 | Pit Wall 1.0.x | Assetto Corsa EVO, F1 25 et Forza Horizon 6 |
+| 21 décembre 2026 | Pit Wall 1.1.0 | F1 Manager 2024 : l'application passe aussi du côté des stratèges |
+| 22 décembre 2026 | Pit Wall 1.2.0 | Overlay en jeu |
+| 23 décembre 2026 | **Le Muret 1.3.0** | Nouveau nom |
+
+## Pourquoi « Le Muret »
+
+Le muret des stands, c'est « pit wall » en français : l'endroit d'où l'équipe suit la course, lit les données et parle au pilote. Le nom convient autant à celui qui roule qu'à celui qui dirige une écurie, et il garde le sens du premier.
+
+## Ce qui a gardé l'ancien nom
+
+- Les versions 1.0.0 à 1.2.0, publiées sous le nom Pit Wall, restent telles quelles.
+- Chaque version contient aussi un fichier `PitWall.exe`, identique à `LeMuret.exe`, pour que les anciennes installations puissent se mettre à jour.
