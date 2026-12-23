@@ -1,50 +1,57 @@
-# Pit Wall Télémétrie
+# Le Muret
 
-[![Télécharger](https://img.shields.io/github/v/release/Skypold/pitwall-releases?label=t%C3%A9l%C3%A9charger&style=flat-square&color=e10600)](https://github.com/Skypold/pitwall-releases/releases/latest) ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white) ![Jeux](https://img.shields.io/badge/jeux-AC%20EVO%20%C2%B7%20F1%2025%20%C2%B7%20FH6-555?style=flat-square)
+> **Avant, ça s'appelait Pit Wall.** L'application a changé de nom avec la version 1.3.0, tes sessions sont reprises automatiquement. [L'histoire du projet](HISTOIRE.md)
 
-Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**. Pit Wall enregistre chaque tour, analyse ton pilotage virage par virage, te parle pendant que tu roules et garde la trace de tes setups. Gratuit, un seul fichier `PitWall.exe`, rien à installer.
+[![Télécharger](https://img.shields.io/github/v/release/Skypold/le-muret-releases?label=t%C3%A9l%C3%A9charger&style=flat-square&color=e10600)](https://github.com/Skypold/le-muret-releases/releases/latest) ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white) ![Jeux](https://img.shields.io/badge/jeux-AC%20EVO%20%C2%B7%20F1%2025%20%C2%B7%20FH6%20%C2%B7%20F1M24-555?style=flat-square)
 
-**[⬇ Télécharger la dernière version](https://github.com/Skypold/pitwall-releases/releases/latest)**
+Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. Le Muret enregistre chaque tour, analyse ton pilotage virage par virage, te parle pendant que tu roules et garde la trace de tes setups. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
 
-## Ce que fait Pit Wall
+**[⬇ Télécharger la dernière version](https://github.com/Skypold/le-muret-releases/releases/latest)**
+
+## Ce que fait Le Muret
 
 - **Tours enregistrés automatiquement**, avant ou après le lancement du jeu, avec vitesse, freins, accélérateur, rapport, volant, pneus et carburant.
 - **Analyse virage par virage** : où tu perds du temps par rapport à ton tour de référence, point de freinage, vitesse mini, sortie de virage.
 - **Coach vocal** : quelques secondes avant le freinage, au plus 3 ordres courts par tour sur les virages où tu perds le plus (« 3, freine plus tard »). La voix passe par Windows, même jeu en plein écran.
+- **Muret de course pour F1 Manager 2024** : classement en direct, pneus, plans d'arrêts, stratégies adverses et onglet Écurie.
+- **Overlay en jeu** : delta, secteurs, barre de freinage et bilan de chaque virage.
 - **Suivi du setup** : le setup enregistré est copié dans la session (AC EVO) ou lu directement dans le jeu (F1 25). Comparaison de deux setups.
 - **Échange de sessions** avec un autre pilote (export et import en zip).
-- **Mises à jour intégrées** : un bandeau propose la nouvelle version, Pit Wall se met à jour et redémarre.
+- **Mises à jour intégrées** : un bandeau propose la nouvelle version, Le Muret se met à jour et redémarre.
 
 ## Installation
 
-1. Télécharger `PitWall.exe` depuis la [dernière version](https://github.com/Skypold/pitwall-releases/releases/latest) et le ranger dans un dossier à toi, par exemple `C:\Users\<nom>\Pit Wall`.
+1. Télécharger `LeMuret.exe` depuis la [dernière version](https://github.com/Skypold/le-muret-releases/releases/latest) et le ranger dans un dossier à toi, par exemple `C:\Users\<nom>\Le Muret`.
 2. Le lancer. Windows peut afficher « Windows a protégé votre ordinateur » (application non signée) : cliquer **Informations complémentaires**, puis **Exécuter quand même**.
 3. Au premier lancement, un assistant demande ton nom de pilote, ton jeu (avec vérification en direct) et la voix.
 
-Les sessions et réglages sont rangés dans `C:\Users\<nom>\Pit Wall`, sur le disque local. Les mises à jour n'y touchent pas.
+Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le disque local. Les mises à jour n'y touchent pas.
 
 ## Réglages à faire dans le jeu
 
 | Jeu | Où | Réglage |
 |---|---|---|
-| Assetto Corsa EVO | rien à régler | Pit Wall lit la mémoire partagée du jeu |
+| Assetto Corsa EVO | rien à régler | Le Muret lit la mémoire partagée du jeu |
 | F1 25 | Réglages > Télémétrie | UDP activée, diffusion désactivée, IP `127.0.0.1`, port `20777`, 60 Hz, format UDP 2025 |
 | Forza Horizon 6 | Paramètres > HUD et jouabilité | Data Out activé, IP `127.0.0.1`, port `5400` |
 
-Le bouton **?** dans Pit Wall rappelle ces réglages.
+Le bouton **?** dans Le Muret rappelle ces réglages.
 
 ## Limites connues
 
-- **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Pit Wall reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
+- **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Le Muret reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
 - **F1 25** : carburant en kg, pneus en température intérieure et de surface.
 - Windows uniquement.
 
 ## Versions
 
-Le détail de chaque version est dans les [notes de version](https://github.com/Skypold/pitwall-releases/releases).
+Le détail de chaque version est dans les [notes de version](https://github.com/Skypold/le-muret-releases/releases).
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.3.0 | 23/12/2026 | Pit Wall devient Le Muret |
+| 1.2.0 | 22/12/2026 | Overlay en jeu |
+| 1.1.x | 21/12/2026 | F1 Manager 2024 |
 | 1.0.6 | 13/12/2026 | Contre-la-montre Forza Horizon 6 enregistrés (tours et chrono calculés par Pit Wall) |
 | 1.0.5 | 13/12/2026 | Mise à jour possible depuis un dossier protégé, erreur lisible |
 | 1.0.4 | 13/12/2026 | FH6 : un tracé = une session, rembobinage géré ; F1 25 : écuries F2, qualif et sprint séparées |
@@ -55,7 +62,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 ## Auteur
 
-Paul-Émile Ducatel, ingénieur génie industriel (EILCO). Pit Wall n'est affilié à aucun éditeur de jeu. Le code source n'est pas public ; ce dépôt ne contient que les téléchargements.
+Paul-Émile Ducatel, ingénieur génie industriel (EILCO). Le Muret n'est affilié à aucun éditeur de jeu. Le code source n'est pas public ; ce dépôt ne contient que les téléchargements.
 
 <!-- portfolio -->
 ## Autres projets F1
