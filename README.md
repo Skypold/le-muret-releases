@@ -8,7 +8,9 @@
 
 Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. Le Muret enregistre chaque tour, analyse ton pilotage virage par virage, te parle pendant que tu roules et garde la trace de tes setups. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
 
-**[⬇ Télécharger la dernière version](https://github.com/Skypold/le-muret-releases/releases/latest)**
+**[⬇ Télécharger la dernière version](https://github.com/Skypold/le-muret-releases/releases/latest)** · **[💬 Rejoindre le Discord](https://discord.gg/7C6tNtNkBY)**
+
+Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour les prochaines nouveautés.
 
 ## Ce que fait Le Muret
 
@@ -51,6 +53,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.3.1 | 23/12/2026 | Nouveau logo |
 | 1.3.0 | 23/12/2026 | Pit Wall devient Le Muret |
 | 1.2.0 | 22/12/2026 | Overlay en jeu |
 | 1.1.x | 21/12/2026 | F1 Manager 2024 |
