@@ -2,26 +2,35 @@
 
 # Le Muret
 
+**Français** · [English](README.en.md)
+
 > **Avant, ça s'appelait Pit Wall.** L'application a changé de nom avec la version 1.3.0, tes sessions sont reprises automatiquement. [L'histoire du projet](HISTOIRE.md)
 
 [![Télécharger](https://img.shields.io/github/v/release/Skypold/le-muret-releases?label=t%C3%A9l%C3%A9charger&style=flat-square&color=e10600)](https://github.com/Skypold/le-muret-releases/releases/latest) ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white) ![Jeux](https://img.shields.io/badge/jeux-AC%20EVO%20%C2%B7%20F1%2025%20%C2%B7%20FH6%20%C2%B7%20F1M24-555?style=flat-square)
 
-Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. Le Muret enregistre chaque tour, analyse ton pilotage virage par virage, te parle pendant que tu roules et garde la trace de tes setups. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
+Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. Le Muret enregistre chaque tour, te dit où tu perds du temps, te parle pendant que tu roules et garde la trace de tes setups. En français ou en anglais. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
 
 **[⬇ Télécharger la dernière version](https://github.com/Skypold/le-muret-releases/releases/latest)** · **[💬 Rejoindre le Discord](https://discord.gg/7C6tNtNkBY)**
 
 Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour les prochaines nouveautés.
 
+![Le bilan d'une séance : meilleur tour, objectif et virages où tu perds du temps](captures/bilan.png)
+
 ## Ce que fait Le Muret
 
+- **Bilan de séance** : ton meilleur tour, les deux virages où tu perds le plus et un seul objectif, adapté à ton niveau.
+- **Objectifs de la semaine** : jours de piste, tours propres et virages réussis, d'après tes semaines précédentes.
 - **Tours enregistrés automatiquement**, avant ou après le lancement du jeu, avec vitesse, freins, accélérateur, rapport, volant, pneus et carburant.
 - **Analyse virage par virage** : où tu perds du temps par rapport à ton tour de référence, point de freinage, vitesse mini, sortie de virage.
-- **Coach vocal** : quelques secondes avant le freinage, au plus 3 ordres courts par tour sur les virages où tu perds le plus (« 3, freine plus tard »). La voix passe par Windows, même jeu en plein écran.
+- **Coach vocal** : quelques secondes avant le freinage, au plus 3 ordres courts par tour sur les virages où tu perds le plus (« 3, freine plus tard »). Voix de Windows, ou huit voix naturelles à télécharger (quatre en français, quatre en anglais) qui marchent ensuite sans connexion.
 - **Muret de course pour F1 Manager 2024** : classement en direct, pneus, plans d'arrêts, stratégies adverses et onglet Écurie.
 - **Overlay en jeu** : delta, secteurs, barre de freinage et bilan de chaque virage.
 - **Suivi du setup** : le setup enregistré est copié dans la session (AC EVO) ou lu directement dans le jeu (F1 25). Comparaison de deux setups.
+- **Partage de setups entre amis** : un fichier à envoyer, comparé au tien à la réception, puis copié dans AC EVO en un clic. Pour F1 25, les valeurs sont à recopier au garage.
 - **Échange de sessions** avec un autre pilote (export et import en zip).
 - **Mises à jour intégrées** : un bandeau propose la nouvelle version, Le Muret se met à jour et redémarre.
+
+![Les objectifs de la semaine](captures/semaine.png)
 
 ## Installation
 
@@ -45,6 +54,7 @@ Le bouton **?** dans Le Muret rappelle ces réglages.
 
 - **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Le Muret reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
 - **F1 25** : carburant en kg, pneus en température intérieure et de surface.
+- Les numéros de virage sont ceux du Muret, pas toujours ceux du circuit officiel.
 - Windows uniquement.
 
 ## Versions
@@ -53,6 +63,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.4.0 | 24/12/2026 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
 | 1.3.2 | 23/12/2026 | Overlay : message clair quand il manque un tour de référence |
 | 1.3.1 | 23/12/2026 | Nouveau logo |
 | 1.3.0 | 23/12/2026 | Pit Wall devient Le Muret |
@@ -69,6 +80,10 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 ## Auteur
 
 Paul-Émile Ducatel, ingénieur génie industriel (EILCO). Le Muret n'est affilié à aucun éditeur de jeu. Le code source n'est pas public ; ce dépôt ne contient que les téléchargements.
+
+## Voix naturelles
+
+Elles ne sont pas dans `LeMuret.exe` : l'application les télécharge à ta demande chez leurs auteurs. Moteur [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (k2-fsa), avec Piper, Kokoro et eSpeak NG. Siwis (corpus SIWIS, CC BY 4.0), Jessica et Pierre (corpus UPMC, CC BY-SA 4.0), Northern English (OpenSLR 83, CC BY-SA 4.0), Jenny (Dioco), voix Kokoro (hexgrad, Apache 2.0).
 
 <!-- portfolio -->
 ## Autres projets F1

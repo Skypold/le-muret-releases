@@ -16,6 +16,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 22 décembre 2026 | Pit Wall 1.2.0 | Overlay en jeu |
 | 23 décembre 2026 | **Le Muret 1.3.0** | Nouveau nom |
 | 23 décembre 2026 | Le Muret 1.3.1 | Nouveau logo : le M posé sur le muret |
+| 24 décembre 2026 | Le Muret 1.4.0 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
 
 ## Pourquoi « Le Muret »
 
