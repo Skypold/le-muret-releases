@@ -70,6 +70,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.5.1 | 24/12/2026 | Sécurité renforcée ([détails](SECURITY.md)) |
 | 1.5.0 | 24/12/2026 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
 | 1.4.0 | 24/12/2026 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
 | 1.3.2 | 23/12/2026 | Overlay : message clair quand il manque un tour de référence |

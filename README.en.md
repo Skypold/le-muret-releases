@@ -47,7 +47,7 @@ Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touc
 
 Drift mode is a first version. Games provide neither track edges nor painted zones, so Le Muret places its own zones from the known corners of the track. There are no zones in free roam.
 
-Windows only. Release notes are in French. Voice credits are in the [French page](README.md#voix-naturelles).
+Security: see [SECURITY.md](SECURITY.md). Windows only. Release notes are in French. Voice credits are in the [French page](README.md#voix-naturelles).
 
 ## Author
 
