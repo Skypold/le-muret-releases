@@ -19,9 +19,15 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 - **Voice coach**: a few seconds before braking, at most 3 short calls per lap. Windows voices, or natural voices you can download once and use offline.
 - **In-game overlay**: delta, sectors, braking bar and a debrief of each corner.
 - **Setup sharing**: send a file to a friend, who can compare it with their own setup and copy it into AC EVO in one click. For F1 25, the values must be entered in the garage.
+- **Drift mode** (AC EVO and Forza Horizon 6): a live score with a multiplier, like in a skateboarding game, and your best runs ranked by track and car.
 - **Pit wall for F1 Manager 2024**: live standings, tyres, stop plans and rival strategies.
+- **Car setup finder for F1 Manager 2024**: enter the driver's feedback, and Le Muret suggests the next run until the setup is ideal.
 
 ![Weekly goals](captures/week.png)
+
+![Drift score over the game, demo values](captures/drift.png)
+
+![Finding the ideal setup in F1 Manager 2024](captures/car-setup.png)
 
 ## Install
 
@@ -38,6 +44,8 @@ Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touc
 | Assetto Corsa EVO | nothing to set | Le Muret reads the game's shared memory |
 | F1 25 | Settings > Telemetry | UDP on, broadcast off, IP `127.0.0.1`, port `20777`, 60 Hz, UDP format 2025 |
 | Forza Horizon 6 | Settings > HUD and Gameplay | Data Out on, IP `127.0.0.1`, port `5400` |
+
+Drift mode is a first version. Games provide neither track edges nor painted zones, so Le Muret places its own zones from the known corners of the track. There are no zones in free roam.
 
 Windows only. Release notes are in French. Voice credits are in the [French page](README.md#voix-naturelles).
 

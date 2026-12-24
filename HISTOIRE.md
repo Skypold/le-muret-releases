@@ -17,6 +17,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 23 décembre 2026 | **Le Muret 1.3.0** | Nouveau nom |
 | 23 décembre 2026 | Le Muret 1.3.1 | Nouveau logo : le M posé sur le muret |
 | 24 décembre 2026 | Le Muret 1.4.0 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
+| 24 décembre 2026 | Le Muret 1.5.0 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
 
 ## Pourquoi « Le Muret »
 

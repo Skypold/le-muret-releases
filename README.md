@@ -23,7 +23,9 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 - **Tours enregistrés automatiquement**, avant ou après le lancement du jeu, avec vitesse, freins, accélérateur, rapport, volant, pneus et carburant.
 - **Analyse virage par virage** : où tu perds du temps par rapport à ton tour de référence, point de freinage, vitesse mini, sortie de virage.
 - **Coach vocal** : quelques secondes avant le freinage, au plus 3 ordres courts par tour sur les virages où tu perds le plus (« 3, freine plus tard »). Voix de Windows, ou huit voix naturelles à télécharger (quatre en français, quatre en anglais) qui marchent ensuite sans connexion.
+- **Mode drift** (AC EVO et Forza Horizon 6) : un score en direct avec un multiplicateur, comme dans un jeu de skate, et le classement de tes meilleurs passages par circuit et par voiture.
 - **Muret de course pour F1 Manager 2024** : classement en direct, pneus, plans d'arrêts, stratégies adverses et onglet Écurie.
+- **Réglages de la voiture dans F1 Manager 2024** : tu notes l'avis du pilote, Le Muret propose l'essai suivant jusqu'au réglage idéal.
 - **Overlay en jeu** : delta, secteurs, barre de freinage et bilan de chaque virage.
 - **Suivi du setup** : le setup enregistré est copié dans la session (AC EVO) ou lu directement dans le jeu (F1 25). Comparaison de deux setups.
 - **Partage de setups entre amis** : un fichier à envoyer, comparé au tien à la réception, puis copié dans AC EVO en un clic. Pour F1 25, les valeurs sont à recopier au garage.
@@ -31,6 +33,10 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 - **Mises à jour intégrées** : un bandeau propose la nouvelle version, Le Muret se met à jour et redémarre.
 
 ![Les objectifs de la semaine](captures/semaine.png)
+
+![Le score de drift par-dessus le jeu, valeurs de démonstration](captures/drift.png)
+
+![La recherche du réglage idéal dans F1 Manager 2024](captures/voiture.png)
 
 ## Installation
 
@@ -55,6 +61,7 @@ Le bouton **?** dans Le Muret rappelle ces réglages.
 - **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Le Muret reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
 - **F1 25** : carburant en kg, pneus en température intérieure et de surface.
 - Les numéros de virage sont ceux du Muret, pas toujours ceux du circuit officiel.
+- **Drift** : première version, le barème évoluera avec vos retours. Les jeux ne donnent ni les bords de piste ni les zones peintes : Le Muret place ses propres zones d'après les virages connus du circuit. Pas de zones en balade libre.
 - Windows uniquement.
 
 ## Versions
@@ -63,6 +70,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.5.0 | 24/12/2026 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
 | 1.4.0 | 24/12/2026 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
 | 1.3.2 | 23/12/2026 | Overlay : message clair quand il manque un tour de référence |
 | 1.3.1 | 23/12/2026 | Nouveau logo |
