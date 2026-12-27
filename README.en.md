@@ -35,7 +35,7 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 2. Run it. Windows may show "Windows protected your PC" (the app is not signed): click **More info**, then **Run anyway**.
 3. An assistant asks for your driver name, your game and the voice. The app follows your Windows language; you can change it in Settings.
 
-Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touch them. They are never sent over the Internet: see [SECURITY.md](SECURITY.md).
+Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touch them. Your sessions are never sent over the Internet: see [SECURITY.md](SECURITY.md).
 
 ## Game settings
 

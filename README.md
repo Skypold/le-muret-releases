@@ -44,7 +44,7 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 2. Le lancer. Windows peut afficher « Windows a protégé votre ordinateur » (application non signée) : cliquer **Informations complémentaires**, puis **Exécuter quand même**.
 3. Au premier lancement, un assistant demande ton nom de pilote, ton jeu (avec vérification en direct) et la voix.
 
-Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le disque local. Les mises à jour n'y touchent pas. Elles ne sont jamais envoyées sur Internet : [ce que fait Le Muret pour ta sécurité](SECURITY.md).
+Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le disque local. Les mises à jour n'y touchent pas. Tes sessions ne sont jamais envoyées sur Internet : [ce que fait Le Muret pour ta sécurité](SECURITY.md).
 
 ## Réglages à faire dans le jeu
 
