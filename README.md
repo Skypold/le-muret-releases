@@ -44,7 +44,7 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 2. Le lancer. Windows peut afficher « Windows a protégé votre ordinateur » (application non signée) : cliquer **Informations complémentaires**, puis **Exécuter quand même**.
 3. Au premier lancement, un assistant demande ton nom de pilote, ton jeu (avec vérification en direct) et la voix.
 
-Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le disque local. Les mises à jour n'y touchent pas.
+Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le disque local. Les mises à jour n'y touchent pas. Elles ne sont jamais envoyées sur Internet : [ce que fait Le Muret pour ta sécurité](SECURITY.md).
 
 ## Réglages à faire dans le jeu
 
@@ -56,12 +56,15 @@ Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le di
 
 Le bouton **?** dans Le Muret rappelle ces réglages.
 
+**F1 25 sur console, ou lecture sur ton téléphone :** active « Accès depuis le réseau » dans Réglages, puis relance Le Muret. Sur la console, mets l'adresse IP de ton PC à la place de `127.0.0.1`. À réserver à ton réseau personnel.
+
 ## Limites connues
 
 - **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Le Muret reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
 - **F1 25** : carburant en kg, pneus en température intérieure et de surface.
 - Les numéros de virage sont ceux du Muret, pas toujours ceux du circuit officiel.
 - **Drift** : première version, le barème évoluera avec vos retours. Les jeux ne donnent ni les bords de piste ni les zones peintes : Le Muret place ses propres zones d'après les virages connus du circuit. Pas de zones en balade libre.
+- **Partage de setups vers AC EVO** : tout neuf, pas encore confirmé en jeu. Si un setup copié n'apparaît pas dans le jeu, dis-le sur le Discord.
 - Windows uniquement.
 
 ## Versions

@@ -35,7 +35,7 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 2. Run it. Windows may show "Windows protected your PC" (the app is not signed): click **More info**, then **Run anyway**.
 3. An assistant asks for your driver name, your game and the voice. The app follows your Windows language; you can change it in Settings.
 
-Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touch them.
+Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touch them. They are never sent over the Internet: see [SECURITY.md](SECURITY.md).
 
 ## Game settings
 
@@ -45,9 +45,13 @@ Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touc
 | F1 25 | Settings > Telemetry | UDP on, broadcast off, IP `127.0.0.1`, port `20777`, 60 Hz, UDP format 2025 |
 | Forza Horizon 6 | Settings > HUD and Gameplay | Data Out on, IP `127.0.0.1`, port `5400` |
 
+**F1 25 on a console, or reading on your phone:** turn on network access in Settings, then restart Le Muret. On the console, use your PC's IP address instead of `127.0.0.1`. Keep this for your home network.
+
+Setup sharing to AC EVO is brand new: if a copied setup does not show up in the game, tell us on Discord.
+
 Drift mode is a first version. Games provide neither track edges nor painted zones, so Le Muret places its own zones from the known corners of the track. There are no zones in free roam.
 
-Security: see [SECURITY.md](SECURITY.md). Windows only. Release notes are in French. Voice credits are in the [French page](README.md#voix-naturelles).
+Windows only. Release notes are in French. Voice credits are in the [French page](README.md#voix-naturelles).
 
 ## Author
 
