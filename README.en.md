@@ -16,6 +16,7 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 - **Weekly goals**: track days, clean laps and corner goals, based on your previous weeks.
 - **Automatic lap recording**: speed, brakes, throttle, gear, steering, tyres and fuel.
 - **Corner-by-corner analysis** against your reference lap: braking point, minimum speed, corner exit.
+- **A reference that improves corner by corner**: your best passes, including the following straight, replace those of the reference lap for the overlay and the coach.
 - **Voice coach**: a few seconds before braking, at most 3 short calls per lap. Windows voices, or natural voices you can download once and use offline.
 - **In-game overlay**: delta, sectors, braking bar and a debrief of each corner.
 - **Setup sharing**: send a file to a friend, who can compare it with their own setup and copy it into AC EVO in one click. For F1 25, the values must be entered in the garage.

@@ -19,6 +19,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 24 décembre 2026 | Le Muret 1.4.0 | Bilan et objectifs, anglais, voix naturelles, partage de setups |
 | 24 décembre 2026 | Le Muret 1.5.0 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
 | 24 décembre 2026 | Le Muret 1.5.1 | Sécurité renforcée : écoute limitée au PC, mises à jour vérifiées, fichiers reçus contrôlés |
+| 29 décembre 2026 | Le Muret 1.5.2 | Premiers retours des utilisateurs : temps au tour, rapport et overlay corrigés, référence améliorée virage par virage |
 
 ## Pourquoi « Le Muret »
 
@@ -27,4 +28,4 @@ Le muret des stands, c'est « pit wall » en français : l'endroit d'où l'équi
 ## Ce qui a gardé l'ancien nom
 
 - Les versions 1.0.0 à 1.2.0, publiées sous le nom Pit Wall, restent telles quelles.
-- Chaque version contient aussi un fichier `PitWall.exe`, identique à `LeMuret.exe`, pour que les anciennes installations puissent se mettre à jour.
+- Le fichier `PitWall.exe`, copie de `LeMuret.exe`, n'est plus publié après la 1.5.1. Pour quitter Pit Wall 1.2.0 ou une version antérieure, télécharge `LeMuret.exe` : tes données sont reprises.
