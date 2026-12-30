@@ -28,6 +28,7 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 - **Muret de course pour F1 Manager 2024** : classement en direct, pneus, plans d'arrêts, stratégies adverses et onglet Écurie.
 - **Réglages de la voiture dans F1 Manager 2024** : tu notes l'avis du pilote, Le Muret propose l'essai suivant jusqu'au réglage idéal.
 - **Overlay en jeu** : delta, secteurs, barre de freinage et bilan de chaque virage.
+- **Conseils de setup selon ton style** : dis comment tu aimes ta voiture, Le Muret propose un réglage à essayer (valeurs exactes dans F1 25), puis compare tes temps et te dit de garder ou d'annuler.
 - **Suivi du setup** : le setup enregistré est copié dans la session (AC EVO) ou lu directement dans le jeu (F1 25). Comparaison de deux setups.
 - **Partage de setups entre amis** : un fichier à envoyer, comparé au tien à la réception, puis copié dans AC EVO en un clic. Pour F1 25, les valeurs sont à recopier au garage.
 - **Échange de sessions** avec un autre pilote (export et import en zip).
@@ -74,6 +75,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 1.6.0 | 30/12/2026 | Conseils de setup adaptés au style de pilotage, équilibre corrigé dans l'onglet Setup |
 | 1.5.2 | 29/12/2026 | Référence améliorée virage par virage, temps au tour, rapport AC EVO et overlay corrigés |
 | 1.5.1 | 24/12/2026 | Sécurité renforcée ([détails](SECURITY.md)) |
 | 1.5.0 | 24/12/2026 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
