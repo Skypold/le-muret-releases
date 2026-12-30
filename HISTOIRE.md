@@ -20,6 +20,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 24 décembre 2026 | Le Muret 1.5.0 | Mode drift, réglages de la voiture dans F1 Manager 2024 |
 | 24 décembre 2026 | Le Muret 1.5.1 | Sécurité renforcée : écoute limitée au PC, mises à jour vérifiées, fichiers reçus contrôlés |
 | 29 décembre 2026 | Le Muret 1.5.2 | Premiers retours des utilisateurs : temps au tour, rapport et overlay corrigés, référence améliorée virage par virage |
+| 30 décembre 2026 | Le Muret 1.6.0 | Conseils de setup adaptés au style de pilotage |
 
 ## Pourquoi « Le Muret »
 

@@ -19,6 +19,7 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 - **A reference that improves corner by corner**: your best passes, including the following straight, replace those of the reference lap for the overlay and the coach.
 - **Voice coach**: a few seconds before braking, at most 3 short calls per lap. Windows voices, or natural voices you can download once and use offline.
 - **In-game overlay**: delta, sectors, braking bar and a debrief of each corner.
+- **Setup advice for your driving style**: say how you like your car, get one change to try at a time (exact values in F1 25), then Le Muret compares your lap times and tells you to keep or undo it.
 - **Setup sharing**: send a file to a friend, who can compare it with their own setup and copy it into AC EVO in one click. For F1 25, the values must be entered in the garage.
 - **Drift mode** (AC EVO and Forza Horizon 6): a live score with a multiplier, like in a skateboarding game, and your best runs ranked by track and car.
 - **Pit wall for F1 Manager 2024**: live standings, tyres, stop plans and rival strategies.
