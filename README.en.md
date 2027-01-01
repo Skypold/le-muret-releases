@@ -16,6 +16,11 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 
 - **Session debrief**: your best lap, the two corners where you lose the most, and one goal set for your level.
 - **Weekly goals**: track days, clean laps and corner goals, based on your previous weeks.
+- **Friend's lap**: send your best lap as a file, no account needed. Each of you sees which corners the other is faster in, and why.
+- **Phone as a second screen**: scan a QR code to get the gap to reference, times, fuel and tyres live over your Wi-Fi.
+- **Training plan**: one goal per session, five steps, three levels, and a week-by-week chart.
+- **Endurance strategy**: several pit plans compared, from your measured consumption and lap times.
+- **Le Mans Ultimate, in test phase**: laps, standings, fuel, energy, tyres and pit advice. Not yet confirmed on track: tell us on Discord what is wrong.
 - **Automatic lap recording**: speed, brakes, throttle, gear, steering, tyres and fuel.
 - **Corner-by-corner analysis** against your reference lap: braking point, minimum speed, corner exit.
 - **A reference that improves corner by corner**: your best passes, including the following straight, replace those of the reference lap for the overlay and the coach.
@@ -26,6 +31,12 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 - **Drift mode** (AC EVO and Forza Horizon 6): a live score with a multiplier, like in a skateboarding game, and your best runs ranked by track and car.
 - **Pit wall for F1 Manager 2024**: live standings, tyres, stop plans and rival strategies.
 - **Car setup finder for F1 Manager 2024**: enter the driver's feedback, and Le Muret suggests the next run until the setup is ideal.
+
+![A friend's lap compared with yours, sample data](captures/friend.jpg)
+
+![Phone as a second screen, made-up race](captures/phone.jpg)
+
+![Training plan, sample data](captures/plan.jpg)
 
 ![Weekly goals](captures/week.jpg)
 
@@ -48,8 +59,11 @@ Your sessions stay on your PC, in `C:\Users\<name>\Le Muret`. Updates never touc
 | Assetto Corsa EVO | nothing to set | Le Muret reads the game's shared memory |
 | F1 25 | Settings > Telemetry | UDP on, broadcast off, IP `127.0.0.1`, port `20777`, 60 Hz, UDP format 2025 |
 | Forza Horizon 6 | Settings > HUD and Gameplay | Data Out on, IP `127.0.0.1`, port `5400` |
+| Le Mans Ultimate (test phase) | Settings > Gameplay | Enable Plugins ON, then restart the game |
 
-**F1 25 on a console, or reading on your phone:** turn on network access in Settings, then restart Le Muret. On the console, use your PC's IP address instead of `127.0.0.1`. Keep this for your home network.
+**Phone as a second screen:** Settings > Phone as a second screen, then scan the QR code. The phone must be on the same Wi-Fi as the PC.
+
+**F1 25 on a console, or all your sessions on another device:** turn on network access in Settings, then restart Le Muret. On the console, use your PC's IP address instead of `127.0.0.1`. Keep this for your home network.
 
 Setup sharing to AC EVO is brand new: if a copied setup does not show up in the game, tell us on Discord.
 

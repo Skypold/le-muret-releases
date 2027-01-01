@@ -8,7 +8,7 @@
 
 [![Télécharger](https://img.shields.io/github/v/release/Skypold/le-muret-releases?label=t%C3%A9l%C3%A9charger&style=flat-square&color=e10600)](https://github.com/Skypold/le-muret-releases/releases/latest) ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white) ![Jeux](https://img.shields.io/badge/jeux-AC%20EVO%20%C2%B7%20F1%2025%20%C2%B7%20FH6%20%C2%B7%20F1M24-555?style=flat-square)
 
-Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. Le Muret enregistre chaque tour, te dit où tu perds du temps, te parle pendant que tu roules et garde la trace de tes setups. En français ou en anglais. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
+Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et **Forza Horizon 6**, et muret de course pour **F1 Manager 2024**. **Le Mans Ultimate** arrive en phase de test. Le Muret enregistre chaque tour, te dit où tu perds du temps, te parle pendant que tu roules et garde la trace de tes setups. En français ou en anglais. Gratuit, un seul fichier `LeMuret.exe`, rien à installer.
 
 **[⬇ Télécharger la dernière version](https://github.com/Skypold/le-muret-releases/releases/latest)** · **[💬 Rejoindre le Discord](https://discord.gg/7C6tNtNkBY)**
 
@@ -22,6 +22,10 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 
 - **Bilan de séance** : ton meilleur tour, les deux virages où tu perds le plus et un seul objectif, adapté à ton niveau.
 - **Objectifs de la semaine** : jours de piste, tours propres et virages réussis, d'après tes semaines précédentes.
+- **Tour d'un ami** : envoie ton meilleur tour dans un fichier, sans compte. Chacun voit dans quels virages l'autre est plus rapide, et pourquoi.
+- **Téléphone en second écran** : scanne un QR code, et l'écart à la référence, les temps, le carburant et les pneus s'affichent en direct par ton Wi-Fi.
+- **Programme de progression** : un objectif par séance, cinq étapes, trois niveaux, et une courbe semaine après semaine.
+- **Stratégie d'endurance** : plusieurs plans d'arrêts comparés, à partir de ta consommation et de tes temps.
 - **Tours enregistrés automatiquement**, avant ou après le lancement du jeu, avec vitesse, freins, accélérateur, rapport, volant, pneus et carburant.
 - **Analyse virage par virage** : où tu perds du temps par rapport à ton tour de référence, point de freinage, vitesse mini, sortie de virage.
 - **Référence qui s'améliore virage par virage** : tes meilleurs passages, ligne droite suivante comprise, remplacent ceux du tour de référence pour l'overlay et le coach.
@@ -35,6 +39,12 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 - **Partage de setups entre amis** : un fichier à envoyer, comparé au tien à la réception, puis copié dans AC EVO en un clic. Pour F1 25, les valeurs sont à recopier au garage.
 - **Échange de sessions** avec un autre pilote (export et import en zip).
 - **Mises à jour intégrées** : un bandeau propose la nouvelle version, Le Muret se met à jour et redémarre.
+
+![Le tour d'un ami comparé au tien, données d'exemple](captures/ami.jpg)
+
+![Le téléphone en second écran, course inventée](captures/telephone.jpg)
+
+![Le programme de progression, données d'exemple](captures/programme.jpg)
 
 ![Les objectifs de la semaine](captures/semaine.jpg)
 
@@ -57,13 +67,18 @@ Les sessions et réglages sont rangés dans `C:\Users\<nom>\Le Muret`, sur le di
 | Assetto Corsa EVO | rien à régler | Le Muret lit la mémoire partagée du jeu |
 | F1 25 | Réglages > Télémétrie | UDP activée, diffusion désactivée, IP `127.0.0.1`, port `20777`, 60 Hz, format UDP 2025 |
 | Forza Horizon 6 | Paramètres > HUD et jouabilité | Data Out activé, IP `127.0.0.1`, port `5400` |
+| Le Mans Ultimate (phase de test) | Settings > Gameplay | Enable Plugins sur ON, puis relancer le jeu |
 
 Le bouton **?** dans Le Muret rappelle ces réglages.
 
-**F1 25 sur console, ou lecture sur ton téléphone :** active « Accès depuis le réseau » dans Réglages, puis relance Le Muret. Sur la console, mets l'adresse IP de ton PC à la place de `127.0.0.1`. À réserver à ton réseau personnel.
+**Téléphone en second écran :** Réglages > Téléphone en second écran, puis scanne le QR code. Le téléphone doit être sur le même Wi-Fi que le PC.
+
+**F1 25 sur console, ou toutes tes sessions sur un autre appareil :** active « Accès depuis le réseau » dans Réglages, puis relance Le Muret. Sur la console, mets l'adresse IP de ton PC à la place de `127.0.0.1`. À réserver à ton réseau personnel.
 
 ## Limites connues
 
+- **Le Mans Ultimate** est en phase de test : écrit d'après la description technique du jeu, pas encore confirmé en piste. Compare les chiffres à ceux du jeu et dis-nous sur le Discord ce qui est faux.
+- **Programme de progression** : première version, les seuils seront réglés avec vos retours.
 - **Forza Horizon 6** n'envoie ni le nom du circuit, ni le numéro de tour en contre-la-montre, ni le setup : Le Muret reconnaît le tracé par sa zone de départ et chronomètre les tours lui-même (à ±0,02 s environ du chrono du jeu). Les sprints A→B ne sont pas découpés en tours.
 - **F1 25** : carburant en kg, pneus en température intérieure et de surface.
 - Les numéros de virage sont ceux du Muret, pas toujours ceux du circuit officiel.
@@ -77,7 +92,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
-| 2.0.0 | DATE | Refonte visuelle : une photo et une couleur pour chaque jeu |
+| 2.0.0 | 01/01/2027 | Refonte visuelle, tour d'un ami, téléphone en second écran, programme de progression, stratégie d'endurance, Le Mans Ultimate en phase de test |
 | 1.6.0 | 30/12/2026 | Conseils de setup adaptés au style de pilotage, équilibre corrigé dans l'onglet Setup |
 | 1.5.2 | 29/12/2026 | Référence améliorée virage par virage, temps au tour, rapport AC EVO et overlay corrigés |
 | 1.5.1 | 24/12/2026 | Sécurité renforcée ([détails](SECURITY.md)) |
