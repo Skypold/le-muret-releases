@@ -8,7 +8,9 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 
 **[⬇ Download the latest version](https://github.com/Skypold/le-muret-releases/releases/latest)** · **[💬 Join the Discord](https://discord.gg/7C6tNtNkBY)**
 
-![Session debrief: best lap, goal and the corners where you lose time](captures/debrief.png)
+![Home: one photo and one colour per game](captures/home.jpg)
+
+![Session debrief: best lap, goal and the corners where you lose time](captures/debrief.jpg)
 
 ## What it does
 
@@ -25,11 +27,11 @@ A sim racing telemetry app for **Assetto Corsa EVO**, **F1 25** and **Forza Hori
 - **Pit wall for F1 Manager 2024**: live standings, tyres, stop plans and rival strategies.
 - **Car setup finder for F1 Manager 2024**: enter the driver's feedback, and Le Muret suggests the next run until the setup is ideal.
 
-![Weekly goals](captures/week.png)
+![Weekly goals](captures/week.jpg)
 
 ![Drift score over the game, demo values](captures/drift.png)
 
-![Finding the ideal setup in F1 Manager 2024](captures/car-setup.png)
+![Finding the ideal setup in F1 Manager 2024](captures/car-setup.jpg)
 
 ## Install
 

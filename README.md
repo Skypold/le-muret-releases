@@ -14,7 +14,9 @@ Application de télémétrie simracing pour **Assetto Corsa EVO**, **F1 25** et 
 
 Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour les prochaines nouveautés.
 
-![Le bilan d'une séance : meilleur tour, objectif et virages où tu perds du temps](captures/bilan.png)
+![L'accueil : une photo et une couleur par jeu](captures/accueil.jpg)
+
+![Le bilan d'une séance : meilleur tour, objectif et virages où tu perds du temps](captures/bilan.jpg)
 
 ## Ce que fait Le Muret
 
@@ -34,11 +36,11 @@ Le Discord du Muret sert à signaler un bug, proposer une idée et voter pour le
 - **Échange de sessions** avec un autre pilote (export et import en zip).
 - **Mises à jour intégrées** : un bandeau propose la nouvelle version, Le Muret se met à jour et redémarre.
 
-![Les objectifs de la semaine](captures/semaine.png)
+![Les objectifs de la semaine](captures/semaine.jpg)
 
 ![Le score de drift par-dessus le jeu, valeurs de démonstration](captures/drift.png)
 
-![La recherche du réglage idéal dans F1 Manager 2024](captures/voiture.png)
+![La recherche du réglage idéal dans F1 Manager 2024](captures/voiture.jpg)
 
 ## Installation
 
@@ -75,6 +77,7 @@ Le détail de chaque version est dans les [notes de version](https://github.com/
 
 | Version | Date | En bref |
 |---|---|---|
+| 2.0.0 | DATE | Refonte visuelle : une photo et une couleur pour chaque jeu |
 | 1.6.0 | 30/12/2026 | Conseils de setup adaptés au style de pilotage, équilibre corrigé dans l'onglet Setup |
 | 1.5.2 | 29/12/2026 | Référence améliorée virage par virage, temps au tour, rapport AC EVO et overlay corrigés |
 | 1.5.1 | 24/12/2026 | Sécurité renforcée ([détails](SECURITY.md)) |

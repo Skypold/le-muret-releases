@@ -21,6 +21,7 @@ Paul-Émile Ducatel, ingénieur en génie industriel et passionné de sport auto
 | 24 décembre 2026 | Le Muret 1.5.1 | Sécurité renforcée : écoute limitée au PC, mises à jour vérifiées, fichiers reçus contrôlés |
 | 29 décembre 2026 | Le Muret 1.5.2 | Premiers retours des utilisateurs : temps au tour, rapport et overlay corrigés, référence améliorée virage par virage |
 | 30 décembre 2026 | Le Muret 1.6.0 | Conseils de setup adaptés au style de pilotage |
+| Janvier 2027 | **Le Muret 2.0** | Refonte visuelle : une photo et une couleur pour chaque jeu |
 
 ## Pourquoi « Le Muret »
 
